@@ -1,0 +1,10 @@
+{
+    "versionCode":  2,
+    "versionName":  "1.0.1",
+    "minVersionCode":  0,
+    "force":  false,
+    "apkUrl":  "https://github.com/zhao695/deeptalk/releases/download/v1.0.1/wangjingwei-1.0.1.apk",
+    "sha256":  "e47c4f616773d4a0020b79f182911d32b1fdc708a6baa74fd9f80d077db4d26b",
+    "size":  59671341,
+    "changelog":  "加入应用内更新检查：以后进入 App 会自动发现新版本。"
+}
